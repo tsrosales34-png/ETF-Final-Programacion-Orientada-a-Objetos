@@ -1,0 +1,28 @@
+Medio de Pago
+
+Identificacion: 500000K
+Name: Pablo Rosales
+Languaje: español
+Efectivo: tarjeta
+Tarjeta: 77777
+
+Orden de Compra
+
+Identificacion: null
+Name: null
+Languaje: null
+Orden de Compra: 6655500000
+
+Hoja de Entrada de Servicio
+
+Identificacion: null
+Name: null
+Languaje: null
+Hoja de entrada de Servicios: 560000
+
+producto Servicio
+Identificacion: null
+Name: null
+Languaje: null
+ProdUctos o Servicios: Lancha
+
